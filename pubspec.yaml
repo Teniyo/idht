@@ -1,0 +1,21 @@
+name: idht
+description: "A Flutter library that accelerates app development with ready-to-use utilities like localization, dependency injection, events, and in-memory database."
+version: 0.1.0
+# homepage: 
+repository: https://github.com/Teniyo/idht
+issue_tracker: https://github.com/Teniyo/idht/issues
+# documentation: 
+topics: [idht, localization, dependency-injection]
+
+environment:
+  sdk: ^3.5.4
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
